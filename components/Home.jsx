@@ -8,7 +8,7 @@ export default function HomePage() {
       id="home"
       className="relative min-h-screen flex items-center justify-center text-left text-white overflow-hidden"
       style={{
-        backgroundImage: "url('barubgt.jpeg')",
+        backgroundImage: "url('barubgt.webp')",
         backgroundSize: "cover",
         backgroundPosition: "center",
       }}

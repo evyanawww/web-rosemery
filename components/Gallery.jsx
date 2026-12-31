@@ -4,14 +4,14 @@ import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 
 const images = [
-  "/Foto/1.jpg",
-  "/Foto/2.JPG",
-  "/Foto/3.JPG",
-  "/Foto/4.jpg",
-  "/Foto/5.jpg",
-  "/Foto/6.JPG",
-  "/Foto/7.jpg",
-  "/Foto/fotorosmeri2026.JPG",
+  "/Foto/1.webp",
+  "/Foto/2.webp",
+  "/Foto/3.webp",
+  "/Foto/4.webp",
+  "/Foto/5.webp",
+  "/Foto/6.webp",
+  "/Foto/7.webp",
+  "/Foto/fotorosmeri2026.webp",
 ];
 
 export default function Gallery() {

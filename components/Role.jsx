@@ -8,9 +8,9 @@ const roles = [
     desc: "Programs the robot’s hardware components, especially servo control. The division also ensures the robot’s movements are synchronized with the rhythm of the music.",
     img: "/Roles/PH.png",
     members: [
-      { nama: "Paundrakha Bajra Denta", jurusan: "P. Teknik Mekatronika'23", foto: "/Anggota/paundrakha.JPG" },
-      { nama: "Lucky Andra Putra", jurusan: "Teknik Elektro'24", foto: "/Anggota/luki.JPG" },
-      { nama: "Eviana Widiyaningsih", jurusan: "P. Teknik Elektronika'25 ", foto: "/Anggota/evi.JPG" },
+      { nama: "Paundrakha Bajra Denta", jurusan: "P. Teknik Mekatronika'23", foto: "/Anggota/paundrakha.webp" },
+      { nama: "Lucky Andra Putra", jurusan: "Teknik Elektro'24", foto: "/Anggota/luki.webp" },
+      { nama: "Eviana Widiyaningsih", jurusan: "P. Teknik Elektronika'25 ", foto: "/Anggota/evi.webp" },
     ],
   },
   {
@@ -18,8 +18,8 @@ const roles = [
     desc: "Division for coordinating the entire team including managing planning, supervision, budget plan, and evaluation. Also ensures smooth communication and designs competition strategies.",
     img: "/Roles/Manager.png",
     members: [
-    { nama: "Mbak Angel", jurusan: "P. Teknik Elektro'23", foto: "/Anggota/angel.JPG" },
-    { nama: "Nadiofega Arianto", jurusan: "Teknik Elektro'24", foto: "/Anggota/vegaarianto.JPG" },
+    { nama: "Mbak Angel", jurusan: "P. Teknik Elektro'23", foto: "/Anggota/angel.webp" },
+    { nama: "Nadiofega Arianto", jurusan: "Teknik Elektro'24", foto: "/Anggota/vegaarianto.webp" },
     ],
   },
   {
@@ -35,10 +35,10 @@ const roles = [
     desc: "Creates and adjusts hand and foot motions for the robot’s choreography, ensuring smooth transitions and expressive dance performances.",
     img: "/Roles/PM.png",
     members: [
-    { nama: "Zahidun Ahmad", jurusan: "Teknik Elektronika'23", foto: "/Anggota/zahidun.png" },
-    { nama: "Muhammad Rafi", jurusan: "Teknik Elektronika'24", foto: "/Anggota/rafi.JPG" },
-    { nama: "Laelani Kalila", jurusan: "Teknik Elektronika'24", foto: "/Anggota/lae.jpg" },
-    { nama: "Deco Ardiandra", jurusan: "Teknik Elektro'25", foto: "/Anggota/deco.JPG" },
+    { nama: "Zahidun Ahmad", jurusan: "Teknik Elektronika'23", foto: "/Anggota/zahidun.webp" },
+    { nama: "Muhammad Rafi", jurusan: "Teknik Elektronika'24", foto: "/Anggota/rafi.webp" },
+    { nama: "Laelani Kalila", jurusan: "Teknik Elektronika'24", foto: "/Anggota/lae.webp" },
+    { nama: "Deco Ardiandra", jurusan: "Teknik Elektro'25", foto: "/Anggota/deco.webp" },
     ],
   },
   {
@@ -46,7 +46,7 @@ const roles = [
     desc: "Designs and builds the robot’s physical structure, including the frame and drive system. Also in charge of constructing and maintaining the competition arena.",
     img: "/Roles/Mekanik.png",
     members: [
-    { nama: "Hendro Wahyu Hendrawan hah?", jurusan: "P. Teknik Elektro'24", foto: "/Anggota/wahyu.JPG" },
+    { nama: "Hendro Wahyu Hendrawan hah?", jurusan: "P. Teknik Elektro'24", foto: "/Anggota/wahyu.webp" },
     ],
   },
   {
@@ -54,7 +54,7 @@ const roles = [
     desc: "Handles the robot’s visual design, costumes, and ornaments to reflect cultural values and create an appealing artistic appearance.",
     img: "/Roles/Artis.png",
     members: [
-    { nama: "Ita Purnamasari", jurusan: "Tata Busana'24", foto: "/Anggota/ita.jpg" },
+    { nama: "Ita Purnamasari", jurusan: "Tata Busana'24", foto: "/Anggota/ita.webp" },
     ],
   },
 ];
