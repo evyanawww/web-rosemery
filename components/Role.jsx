@@ -27,7 +27,7 @@ const roles = [
     desc: "Focuses on the robot’s electrical system and wiring. This division ensures proper assembly and wiring connections for stable power distribution and reliable performance.",
     img: "/Roles/Elektronik.png",
     members: [    
-    { nama: "Abhinaya Hafiz Saputra", jurusan: "P. Teknik Elektronika'25", foto: "/Anggota/abhin.JPG" },
+    { nama: "Abhinaya Hafiz Saputra", jurusan: "P. Teknik Elektronika'25", foto: "/Anggota/abhin.webp" },
   ],
   },
   {
@@ -46,7 +46,7 @@ const roles = [
     desc: "Designs and builds the robot’s physical structure, including the frame and drive system. Also in charge of constructing and maintaining the competition arena.",
     img: "/Roles/Mekanik.png",
     members: [
-    { nama: "Hedro Wahyu Hendrawan hah?", jurusan: "P. Teknik Elektro'24", foto: "/Anggota/wahyu.JPG" },
+    { nama: "Hendro Wahyu Hendrawan hah?", jurusan: "P. Teknik Elektro'24", foto: "/Anggota/wahyu.JPG" },
     ],
   },
   {
