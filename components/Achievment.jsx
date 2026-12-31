@@ -11,7 +11,7 @@ export default function Achievement() {
         "Juara 1 KRSTI Wilayah 1 Tahun 2024",
         "Juara 2 KRSTI Nasional 2024",
       ],
-      img: "/Foto/3.JPG",
+      img: "/Foto/3.webp",
     },
     {
       year: "2023",
