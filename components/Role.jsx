@@ -18,8 +18,8 @@ const roles = [
     desc: "Division for coordinating the entire team including managing planning, supervision, budget plan, and evaluation. Also ensures smooth communication and designs competition strategies.",
     img: "/Roles/Manager.png",
     members: [
-    { nama: "Mbak Angel", jurusan: "P. Teknik Elektro'23", foto: "/Anggota/angel.webp" },
-    { nama: "Nadiofega Arianto", jurusan: "Teknik Elektro'24", foto: "/Anggota/vegaarianto.webp" },
+    { nama: "Angelina Hermanindya", jurusan: "P. Teknik Elektro'23", foto: "/Anggota/angel.webp" },
+    { nama: "Nadiofega", jurusan: "Teknik Elektro'24", foto: "/Anggota/vegaarianto.webp" },
     ],
   },
   {
@@ -35,7 +35,7 @@ const roles = [
     desc: "Creates and adjusts hand and foot motions for the robot’s choreography, ensuring smooth transitions and expressive dance performances.",
     img: "/Roles/PM.png",
     members: [
-    { nama: "Zahidun Ahmad", jurusan: "Teknik Elektronika'23", foto: "/Anggota/zahidun.webp" },
+    { nama: "Zahidan Akhmad", jurusan: "Teknik Elektronika'23", foto: "/Anggota/zahidun.webp" },
     { nama: "Muhammad Rafi", jurusan: "Teknik Elektronika'24", foto: "/Anggota/rafi.webp" },
     { nama: "Laelani Kalila", jurusan: "Teknik Elektronika'24", foto: "/Anggota/lae.webp" },
     { nama: "Deco Ardiandra", jurusan: "Teknik Elektro'25", foto: "/Anggota/deco.webp" },
@@ -46,7 +46,7 @@ const roles = [
     desc: "Designs and builds the robot’s physical structure, including the frame and drive system. Also in charge of constructing and maintaining the competition arena.",
     img: "/Roles/Mekanik.png",
     members: [
-    { nama: "Hendro Wahyu Hendrawan hah?", jurusan: "P. Teknik Elektro'24", foto: "/Anggota/wahyu.webp" },
+    { nama: "Alfrida Wahyu Hendrawan", jurusan: "P. Teknik Elektro'24", foto: "/Anggota/wahyu.webp" },
     ],
   },
   {

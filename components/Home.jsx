@@ -4,17 +4,21 @@ import { Typewriter } from "react-simple-typewriter";
 
 export default function HomePage() {
   return (
-    <section
-      id="home"
-      className="relative min-h-screen flex items-center justify-center text-left text-white overflow-hidden"
-      style={{
-        backgroundImage: "url('barubgt.webp')",
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-      }}
-    >
-      {/* Overlay gradasi pink transparan */}
-      <div className="absolute inset-0 bg-gradient-to-r from-pink-600/60 via-pink-500/30 to-transparent"></div>
+<section
+  id="home"
+  className="relative min-h-screen flex items-end landscape:items-center justify-center pb-16 landscape:pb-0 text-left text-white overflow-hidden"
+>
+  <picture>
+    <source media="(orientation: portrait)" srcSet="/barubgt-mobile.webp" />
+    <img
+      src="/barubgt.webp"
+      alt="Tim Rosemery"
+      className="absolute inset-0 w-full h-full object-cover"
+    />
+  </picture>
+
+  {/* Overlay: dari bawah di HP, dari kiri di laptop */}
+  <div className="absolute inset-0 bg-gradient-to-t landscape:bg-gradient-to-r from-pink-600/70 via-pink-500/20 to-transparent"></div>
 
       {/* Konten */}
       <div className="relative z-10 w-full max-w-3xl px-4 sm:px-6 md:px-12 text-center sm:text-left">
